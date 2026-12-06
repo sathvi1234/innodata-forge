@@ -1,0 +1,6 @@
+{
+  "name": "CodeForge Autopilot",
+  "description": "AI-powered developer platform that transforms open-source repositories into structured, reproducible feature-development coding tasks, test suites, Harbor-compatible packages, and validation reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
